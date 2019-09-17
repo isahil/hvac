@@ -1,0 +1,24 @@
+@import url('');
+
+#main {
+    color: blue;
+    font-family: 'Alegreya Sans';
+    text-align: center;
+}
+
+#title {
+    font-family: 'Alegreya Sans';
+    font-size: 60px;
+    text-align: center;
+}
+
+#img-div {
+    background-color: gray;
+    padding: 50px;
+}
+
+#image {
+    height: 300px;
+    display: block;
+    margin: auto;
+}
