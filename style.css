@@ -1,0 +1,38 @@
+body {
+    font-family: cursive;
+    background-color: white;
+}
+
+p {
+    font-family: cursive;
+    color: brown
+}
+
+h1 {
+    font-family: cursive;
+    color: rgb(246, 247, 247);
+    size: 2em;
+    background-color: black;
+    border: 2px solid red;
+    border-radius: 10px;
+    text-align: center;
+    padding: 50px;
+}
+
+img {
+    height: 275;
+    border: outset rgb(34, 31, 31);
+    padding: 5px;
+    border-radius: 10px;
+    display: block;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.nav {
+    font-family: 'Courier New', Courier, monospace;
+    padding: 10px;
+    text-align: center;
+    border: 0.5px solid red;
+    border-radius: 10px;
+}
