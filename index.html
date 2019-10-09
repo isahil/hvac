@@ -1,14 +1,15 @@
-<html> 
-    <head> 
-        <title> Home </title>
+<html>
 
-        <script src="app.js"></script>
+<head>
+    <title> Home </title>
 
-        <link href="style.css" rel="stylesheet">
-    </head> 
+    <script src="app.js"> </script>
+
+    <link href="style.css" rel="stylesheet">
+</head>
+
 <body>
-<p> 
-    <h1> No Staycation, Yes Vacation </h1> 
+    <h1> No Staycation, Yes Vacation </h1>
     <nav class='nav'>
         <a href='index.html'> Home </a>
         <a href='gym.html'> Workout </a>
@@ -20,31 +21,42 @@
             </p>
         </article>
     </section> -->
-    <a> 
-        <img src="images/dr.JPG" onclick= picYear(dr)>
+    <a>
+        <img src="images/dr.JPG" onclick="picYear('dr')">
+        <img src="images/niagraFalls.JPG" onclick="picYear('Niagra Falls')">
     </a>
     <br>
 
     <form>
-        <
+
     </form>
 
-    <a> 
-        <p> I believe in vaca therapy. When one travels, it opens up the mind.
-        Traveling helps us see things from a different perspective. 
+    <a>
+        <p> "I believe in vaca therapy. When one travels, it opens up the mind. Traveling helps us see things from a
+            different perspective."" - <strong> Imran Sahil </strong>
+            <br>
+            “Travel isn’t always pretty. It isn’t always comfortable. Sometimes it hurts, it even breaks your heart. But
+            that’s okay. The journey changes you; it should change you. It leaves marks on your memory, on your
+            consciousness, on your heart, and on your body. You take something with you. Hopefully, you leave something
+            good behind.” – <strong> Anthony Bourdain </strong>
         </p>
         <br>
         We get to explore:
-        <ol>
+        <ul>
             <li> Food </li>
             <li> Music </li>
             <li> Culture </li>
             <li> Sceneray </li>
-        </ol>
+        </ul>
     </a>
-</p>
-    <footer> 
 
+    <footer>
+        <button id="footerButton"> CLICK ME </button>
     </footer>
 </body>
+
+<script>
+    document.getElementById('footerButton').addEventListener('click', clickFooterButton);
+</script>
+
 </html>

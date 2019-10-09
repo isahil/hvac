@@ -4,7 +4,7 @@ body {
 }
 
 p {
-    font-family: cursive;
+    font-family: 'Times New Roman', Times, serif;
     color: brown
 }
 
@@ -16,7 +16,12 @@ h1 {
     border: 2px solid red;
     border-radius: 10px;
     text-align: center;
-    padding: 50px;
+    padding: 10px;
+}
+
+h1:hover{
+    border-radius: 0%;
+    transform: scale(-1.5);
 }
 
 img {
@@ -27,6 +32,11 @@ img {
     display: block;
     margin-right: auto;
     margin-left: auto;
+    margin-top: 20px;
+}
+
+img:hover {
+    transform: scale(1.15);
 }
 
 .nav {
