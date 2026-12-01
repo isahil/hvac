@@ -14,11 +14,12 @@
 
 #img-div {
     background-color: gray;
-    padding: 50px;
+    padding: 10px;
 }
 
 #image {
-    height: 300px;
-    display: block;
-    margin: auto;
+  max-width: 100%;
+  display: block;
+  height: auto;
+  margin: 0 auto;   
 }
